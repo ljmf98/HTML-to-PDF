@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #e5e7eb;
+            color: #333;
+        }
+        .main-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background-color: #fff;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        .sidebar {
+            background-color: #042e20; /* Vert très foncé */
+            color: #f3f4f6;
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+        }
+        .main-content {
+            padding: 2.5rem;
+        }
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #1f2937;
+        }
+        .profile-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #6b7280;
+        }
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            color: #042e20; /* Vert très foncé */
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 0.25rem;
+        }
+        .sidebar h2 {
+            color: #f3f4f6;
+            border-bottom: 2px solid #9ca3af;
+        }
+        .list-item {
+            margin-bottom: 0.5rem;
+        }
+        @media (min-width: 768px) {
+            .main-container {
+                flex-direction: row;
+            }
+            .sidebar {
+                flex: 1;
+            }
+            .main-content {
+                flex: 2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-container">
+        <!-- Left Column (Static) -->
+        <div class="sidebar md:w-1/3">
+            <div class="mb-8">
+                <h1 class="text-center text-4xl font-extrabold text-white">Reine C. Baume</h1>
+                <p class="text-center text-xl font-medium text-gray-300 mt-2">Senior Sales Manager</p>
+            </div>
+            
+            <section class="mb-6">
+                <h2 class="text-xl font-bold">Profile</h2>
+                <p id="profile-summary" class="text-gray-200 text-sm mt-4">
+                    With over 9 years of diverse experience in commercial leadership and communication, I am a strategic and results-driven professional. My background in team management and client relationship development has provided me with a unique skill set to drive business growth and exceed sales targets. I am eager to apply my expertise to new, stimulating challenges in a senior sales role.
+                </p>
+            </section>
+            
+            <section class="mb-6">
+                <h2 class="text-xl font-bold">Contact</h2>
+                <ul class="text-gray-200 text-sm mt-4">
+                    <li class="list-item"><strong>Phone :</strong> +353 87 380 9617</li>
+                    <li class="list-item"><strong>Email :</strong> reine.cbaume@gmail.com</li>
+                    <li class="list-item"><strong>Location :</strong> 64 Farran Mulligar N91Y1KC, Co Westmeath, Ireland</li>
+                    <li class="list-item"><strong>LinkedIn :</strong> <a href="https://www.linkedin.com/in/reine-c-baume-b6a18a37b" class="text-emerald-400 hover:underline">reine-c-baume-b6a18a37b</a></li>
+                </ul>
+            </section>
+            
+            <section class="mb-6">
+                <h2 class="text-xl font-bold">Skills</h2>
+                <ul class="text-gray-200 text-sm mt-4">
+                    <li class="list-item"><strong>Sales & Business Development:</strong> Prospecting and loyalty strategies, client management, strategic planning.</li>
+                    <li class="list-item"><strong>Management & Leadership:</strong> Team leadership, motivation, strategic decision-making.</li>
+                    <li class="list-item"><strong>Communication:</strong> Public relations, relationship building, effective communication.</li>
+                    <li class="list-item"><strong>Sophrology:</strong> Support, stress management.</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h2 class="text-xl font-bold">Languages</h2>
+                <ul class="text-gray-200 text-sm mt-4">
+                    <li class="list-item"><strong>French:</strong> Native</li>
+                    <li class="list-item"><strong>English:</strong> Intermediate</li>
+                </ul>
+            </section>
+        </div>
+
+        <!-- Right Column (Main Content) -->
+        <div class="main-content md:w-2/3">
+            <section>
+                <h2 class="text-2xl font-bold text-gray-800">Professional Experience</h2>
+                <div id="experience-section" class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Humanitarian Project Manager | Lys de CHRYSTAL</h3>
+                    <p class="text-sm text-gray-500 mb-2">July 2017 – Present</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Designing and implementing social and environmental development strategies.</li>
+                        <li>Leading social cohesion projects and fundraising operations.</li>
+                        <li>Supporting victims of crises through sophrology.</li>
+                    </ul>
+                </div>
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Sales Manager | Sarl Abeille Sécurité Privée</h3>
+                    <p class="text-sm text-gray-500 mb-2">February 2015 – August 2015</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Managed the sales team and supervised the department.</li>
+                        <li>Developed client prospecting and loyalty strategies.</li>
+                        <li>Controlled the quality of products and commercial productivity.</li>
+                    </ul>
+                </div>
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Communication Agency Manager | HYPOCAMPEVENTS</h3>
+                    <p class="text-sm text-gray-500 mb-2">January 2010 – March 2011</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Expert in event design and execution.</li>
+                        <li>Developed communication and client loyalty strategies.</li>
+                    </ul>
+                </div>
+                
+                <h3 class="text-2xl font-bold text-gray-800 mt-8 mb-4 border-b pb-1">Other Experience</h3>
+                
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Kitchen Assistant | Francesca Ristorante</h3>
+                    <p class="text-sm text-gray-500 mb-2">November 2023 – January 2024</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Assisted with culinary preparation and kitchen maintenance.</li>
+                        <li>Adhered to strict hygiene and safety standards.</li>
+                        <li>Contributed to the smooth operation of the kitchen team.</li>
+                    </ul>
+                </div>
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Client Manager | Sarl RKCOM</h3>
+                    <p class="text-sm text-gray-500 mb-2">September 2005 – November 2006</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Developed commercial innovation and sales techniques.</li>
+                        <li>Achieved sales targets and managed client relationships.</li>
+                    </ul>
+                </div>
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Executive Assistant | RKCOM</h3>
+                    <p class="text-sm text-gray-500 mb-2">May 2005 – August 2005</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Provided direct assistance to the director for administrative and organizational management.</li>
+                        <li>Managed scheduling, mail, and travel.</li>
+                        <li>Prepared meetings and drafted reports.</li>
+                    </ul>
+                </div>
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold text-emerald-900">Luxury Boutique Salesperson | 3B (SARL Kamal)</h3>
+                    <p class="text-sm text-gray-500 mb-2">January 2004 – December 2004</p>
+                    <ul class="list-disc list-inside text-gray-700 space-y-1">
+                        <li>Welcomed and advised high-end clientele.</li>
+                        <li>Managed stock and presented luxury products.</li>
+                        <li>Actively contributed to achieving sales targets and maintaining the boutique's reputation.</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section class="mt-8">
+                <h2 class="text-2xl font-bold text-gray-800">Education</h2>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 mt-4">
+                    <li><strong>IT Training Certificate</strong> | COS/CRPF NEMOURS | 2005</li>
+                    <li><strong>Commercial Assistant Certificate</strong> | EEP Dammarie | 2005</li>
+                    <li><strong>Sophrology Certificate</strong> | EDUCATEL – Paris | 2005</li>
+                    <li><strong>High School Diploma (General Studies)</strong> | Lycée Jean Marie | 1997</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
